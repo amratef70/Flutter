@@ -24,7 +24,12 @@ class HomePage extends StatelessWidget {
           Container(
 
 
-
+            decoration: BoxDecoration(
+              image: DecorationImage(
+                image: AssetImage("assets/img.png"),
+                fit: BoxFit.cover,
+              ),
+            ),
 
           ),
 
