@@ -35,7 +35,19 @@ class HomePage extends StatelessWidget {
 
 
 
-
+          Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                SizedBox(height: 20),
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(12.0),
+                  child: Image.asset('assets/img_1.png'),
+                ),
+              ],
+            ),
+          ),
 
 
 
