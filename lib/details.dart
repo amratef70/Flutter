@@ -68,7 +68,21 @@ class _DetailsPageState extends State<DetailsPage> {
 
                     children: [
 
-
+                // Container for Network Details
+                Container(
+                padding: const EdgeInsets.all(12.0),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(8.0),
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.grey.withOpacity(0.3),
+                    spreadRadius: 2,
+                    blurRadius: 5,
+                    offset: const Offset(0, 3),
+                  ),
+                ],
+              ),),
 
                     ],
                 ),
