@@ -83,6 +83,14 @@ class _NetworksPageState extends State<NetworksPage> {
   Widget build(BuildContext context) {
     return Scaffold(
 
+
+      appBar: AppBar(
+        title: const Text("الشبكات القريبة"),
+        backgroundColor: Colors.cyan,
+
+
+      ),
+
     );
   }
 
