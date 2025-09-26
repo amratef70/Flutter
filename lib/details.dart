@@ -29,7 +29,7 @@ class _DetailsPageState extends State<DetailsPage> {
       return Scaffold(
         appBar: AppBar(
           title: const Text("تفاصيل الشبكة"),
-          backgroundColor: Colors. blue,
+          backgroundColor: Colors. blueAccent,
         ),
 
 
