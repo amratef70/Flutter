@@ -108,7 +108,7 @@ class _NetworksPageState extends State<NetworksPage> {
           child: Text(
             _scanError,
             textAlign: TextAlign.center,
-            style: const TextStyle(color: Colors.red, fontSize: 16),
+            style: const TextStyle(color: Colors.pinkAccent, fontSize: 16),
           ),
         ),
       )
