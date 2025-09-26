@@ -62,6 +62,15 @@ class _NetworksPageState extends State<NetworksPage> {
     }
   }
 
+  IconData getSignalIcon(int level) {
+    if (level > -55) {
+      return Icons.signal_wifi_4_bar;
+    } else if (level > -75) {
+      return Icons.wifi;
+    } else {
+      return Icons.signal_wifi_0_bar;
+    }
+  }
 
 
 }
