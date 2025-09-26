@@ -97,6 +97,41 @@ class _NetworksPageState extends State<NetworksPage> {
         child: const Icon(Icons.refresh),
       ),
 
+
+
+      body: _isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : _scanError.isNotEmpty
+          ? Center(
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: Text(
+            _scanError,
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: Colors.red, fontSize: 16),
+          ),
+        ),
+      )
+          : networks.isEmpty // تم تعديل هذا الشرط قليلاً
+          ? Center(
+        child: Text(
+          // الرسالة هنا تعتمد على _scanError الذي تم تعيينه في _scanNetworks
+          _scanError.isNotEmpty ? _scanError : "لا توجد شبكات متاحة حاليًا. حاول التحديث.",
+          textAlign: TextAlign.center,
+        ),
+      )
+          : ListView.separated(
+        itemCount: networks.length,
+        separatorBuilder: (context, index) => const Divider(),
+
+
+        itemBuilder: (context, index) {
+          final net = networks[index];
+
+
+        },
+      ),
+
     );
   }
 
