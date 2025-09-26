@@ -28,5 +28,40 @@ class _NetworksPageState extends State<NetworksPage> {
     _scanNetworks();
   }
 
+  ///  دالة تستخدم لمسح شبكات ا _scanNetworks()
+  Future<void> _scanNetworks() async {
+    if (!mounted) return;
+    setState(() {
+      _isLoading = true;
+      _scanError = "";
+      networks = [];
+    });
+
+    try {
+      ///
+      final result = await WiFiScan.instance.getScannedResults();
+      if (!mounted) return;
+      setState(() {
+        /// متغير يستخدم لتخزين الشبكات التي تم الحصوا عليها result
+        networks = result;
+        _isLoading = false;
+      });
+      /// شرط
+      if (networks.isEmpty && _scanError.isEmpty) { // عرض الرسالة فقط إذا لم يكن هناك خطأ آخر
+        _scanError = "لم يتم العثور على شبكات. تأكد أن Wi-Fi والموقع مفعلان.";
+        setState(() {}); // لتحديث الواجهة بالرسالة
+      }
+
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        // رسالة خطأ عامة في حالة فشل الفحص لأي سبب (بما في ذلك الأذونات)
+        _scanError = "لم يتم العثور على شبكات. تأكد أن Wi-Fi والموقع مفعلان، وأن الأذونات ممنوحة.";
+        _isLoading = false;
+      });
+    }
+  }
+
+
 
 }
