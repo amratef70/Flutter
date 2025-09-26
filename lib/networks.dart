@@ -13,7 +13,20 @@ class NetworksPage extends StatefulWidget {
 }
 
 class _NetworksPageState extends State<NetworksPage> {
+  /// هنا انشاء مصفوفة للشبكات تلقائي حسب مايظهرين من <WiFiAccessPoint>
+  ///
+  List<WiFiAccessPoint> networks = [];
 
+  /// جاري التحميل
+  bool _isLoading = false;
+  /// متغير نستخدمه اذا كان يوجد اي مشكله
+  String _scanError = "";
+
+  @override
+  void initState() {
+    super.initState();
+    _scanNetworks();
+  }
 
 
 }
