@@ -81,8 +81,21 @@ class _DetailsPageState extends State<DetailsPage> {
                     blurRadius: 5,
                     offset: const Offset(0, 3),
                   ),
+
+
                 ],
-              ),),
+              ),
+              child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [],
+
+              ),
+
+
+                ),
+
+
+
 
                     ],
                 ),
