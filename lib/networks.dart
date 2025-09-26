@@ -88,7 +88,13 @@ class _NetworksPageState extends State<NetworksPage> {
         title: const Text("الشبكات القريبة"),
         backgroundColor: Colors.cyan,
 
+      ),
 
+
+      floatingActionButton: FloatingActionButton(
+        onPressed: _scanNetworks,
+        backgroundColor: Colors.cyan,
+        child: const Icon(Icons.refresh),
       ),
 
     );
