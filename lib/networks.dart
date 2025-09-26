@@ -72,5 +72,11 @@ class _NetworksPageState extends State<NetworksPage> {
     }
   }
 
+  bool _isNetworkSecured(String capabilities) {
+    final securedIdentifiers = ['WEP', 'PSK', 'WPA', 'SAE', 'EAP'];
+    return securedIdentifiers.any((id) => capabilities.toUpperCase().contains(id));
+  }
+
+
 
 }
