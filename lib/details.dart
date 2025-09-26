@@ -54,6 +54,29 @@ class _DetailsPageState extends State<DetailsPage> {
       ),
 
 
+
+
+
+
+
+        body: SingleChildScrollView( // Added SingleChildScrollView for potentially long content
+            child: Padding(
+                padding: const EdgeInsets.all(16.0), // Main padding for the page
+                child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch, // Make children take full width
+
+
+                    children: [
+
+
+
+                    ],
+                ),
+            ),
+        ),
+
+
+
     );
   }
 }
