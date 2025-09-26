@@ -112,7 +112,44 @@ class _DetailsPageState extends State<DetailsPage> {
                 ),
                       const SizedBox(height: 20),
 
+                      Container(
+                        padding: const EdgeInsets.all(12.0), decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(8.0),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.grey.withOpacity(0.3),
+                            spreadRadius: 2,
+                            blurRadius: 5,
+                            offset: const Offset(0, 3),
+                          ),
+                        ],
+                      ),
 
+
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              "الأجهزة المتصلة:",
+                              style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.bold, color: Colors.teal),
+                            ),
+                            const SizedBox(height: 12),
+
+                            const Center(
+                              child: Padding(
+                                padding: EdgeInsets.symmetric(vertical: 20.0),
+                                child: Text(
+                                  "قائمة الأجهزة المتصلة ستظهر هنا.",
+                                  style: TextStyle(fontSize: 16, color: Colors.grey),
+                                  textAlign: TextAlign.center,
+                                ),
+                              ),
+                            ),
+
+                          ],
+                        ),
+                      ),
 
 
 
