@@ -97,6 +97,8 @@ class _DetailsPageState extends State<DetailsPage> {
                     Text("اسم الشبكة (SSID): ${widget.selectedNetwork!.ssid.isNotEmpty ? widget.selectedNetwork!.ssid : 'N/A'}", style: const TextStyle(fontSize: 16)),
                     const SizedBox(height: 8),
                     Text("BSSID: ${widget.selectedNetwork!.bssid}", style: const TextStyle(fontSize: 16)),
+                    const SizedBox(height: 8),
+                    Text("التردد (Frequency): ${widget.selectedNetwork!.frequency} MHz", style: const TextStyle(fontSize: 16)),
 
                   ],
 
