@@ -10,3 +10,42 @@ class DetailsPage extends StatefulWidget {
   @override
   State<DetailsPage> createState() => _DetailsPageState();
 }
+
+
+class _DetailsPageState extends State<DetailsPage> {
+  @override
+  void initState() {
+    super.initState();
+    if (widget.selectedNetwork != null) {
+      print("DetailsPage initState: Received SSID: ${widget.selectedNetwork!.ssid}");
+    } else {
+      print("DetailsPage initState: No network selected.");
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.selectedNetwork == null) {
+      return Scaffold(
+
+
+
+        body: const Center(
+          child: Padding(
+            padding: EdgeInsets.all(20),
+            child: Text(
+              "لم يتم تحديد شبكة.",
+              style: TextStyle(fontSize: 18, color: Colors.grey),
+              textAlign: TextAlign.center,
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Scaffold(
+
+
+    );
+  }
+}
