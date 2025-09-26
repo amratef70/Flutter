@@ -27,7 +27,10 @@ class _DetailsPageState extends State<DetailsPage> {
   Widget build(BuildContext context) {
     if (widget.selectedNetwork == null) {
       return Scaffold(
-
+        appBar: AppBar(
+          title: const Text("تفاصيل الشبكة"),
+          backgroundColor: Colors. blue,
+        ),
 
 
         body: const Center(
